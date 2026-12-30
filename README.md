@@ -38,14 +38,33 @@ Main data entities include:
 - Weather Stations
 - Meteorological Records
 
+## Data Acquisition and Preparation
+
+Python was used to download meteorological datasets from NOAA and prepare the information for database population.
+
+The preparation process included:
+
+- Downloading meteorological datasets from NOAA.
+- Processing and organizing the downloaded files.
+- Using the `split` utility to divide datasets into manageable sections.
+- Preparing records for insertion into Oracle Database 21c.
+
+## Database Design Constraints
+
+The database population process followed specific academic requirements regarding the number of records per table:
+
+- Minimum: More than 50 records per table.
+- Maximum: 150 records per table.
+
+These constraints guided the preparation and distribution of records across the database tables.
 ## Technologies
 
-Technologies and tools used in the project:
-
-- Python
-- SQL
-- Relational Database Management Systems
-- NOAA Data Sources
+| Technology | Purpose |
+|---|---|
+| Oracle Database 21c | Relational database management and data storage |
+| Python | NOAA data acquisition and file processing |
+| SQL | Database definition, queries, and data management |
+| NOAA | Meteorological data source |
 
 ## Project Structure
 
